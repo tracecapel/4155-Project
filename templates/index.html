@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>My Portfolio</title>
+    
+  </head>
+  <body>
+
+    <form method="POST" action = "/users" id="createAccount">
+  <label for="username">Username:</label>
+  <input type="text" id="username" name="username" required />
+  
+ 
+  
+  <label for="password">Password:</label>
+  <input type="password" id="password" name="password" required />
+  
+  <button type="submit">Create User</button> <p>or</p> <button id="login">Login</button>
+</form>
+
+
+  
+    
+
+
+
+    
+
+    <h1 id = "username">Not logged In</h1>
+    <p id="balance"></p>
+    <button id="logout">logout</button>
+    
+    <hr>
+
+    <h2 id="ticker"></h2>
+    <h3>Shares owned: 57.877</h3>
+    <h3>Daily High:</h3>
+    <h4 id="dailyHigh"></h3>
+    <h3>Daily Low:</h3>
+    <h4 id="dailyLow"></h3>
+    <h4>Raw JSON data:</h4>
+    <p id="rawData"></p>
+    <script src="/script.js"></script>
+  </body>
+</html>
